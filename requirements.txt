@@ -1,0 +1,6 @@
+aiogram
+yt-dlp>=2025.01.15
+pandas
+openpyxl
+aiohttp-socks
+ffmpeg-python
